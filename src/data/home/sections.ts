@@ -8,7 +8,7 @@ export const sectionContent = {
     tagline: 'Plataforma de Inteligência de Políticas Públicas Aplicadas',
     subtitle: 'Jornada para um Município Empreendedor',
     description:
-      'Uma plataforma de inteligência que converte dados do território em insights para gerar mas capacidade para a gestão pública transformar o ambiente de negócios do seu território.',
+      'Uma plataforma de inteligência que converte dados do território em insights para gerar mais capacidade para a gestão pública transformar o ambiente de negócios do seu território.',
   },
   // Os 4 pilares da Jornada — fonte única de verdade.
   // `id` é também o anchor de scroll (Home) e a chave de aba (SideNav/SectionJornada).
